@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>METALÚRGICA DIGITAL</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <div class="topo">
+        <div class="logo">
+            <img src="img/logo.png" width="50" height="50" alt="METALÚRGICA DIGITAL">
+        </div>
+
+        <div class="intro">
+            <div class="title">
+                <h2>METALÚRGICA DIGITAL</h2>
+                <h4>Planta Industrial • Células Robotizadas & Estamparias</h4>
+            </div>
+
+            <div class="iot">•IoT Online </div>
+            <div class="versão">IHM v2.4</div>
+        </div>
+
+        <div class="modos">
+            <div class="border"><button class="tecnico">🛠️Modo Técnico (Tablet)</button>
+                <button class="engenheiro">↸Modo Engenheiro (Gestão)</button>
+            </div>
+            <div class="bordert"><button class="turno">🕑Turno 02 • 20:48</button></div>
+        </div>
+    </div>
+
+    <div class="menu">
+        <a class="nav-link " href="index.html">▦ 1. Monitoramento & Alertas 🔴</a>
+        <a class="nav-link ativo" href="robo.html">⚙ 2. Detalhe do Robô / Ativo</a>
+        <a class="nav-link" href="OS.html">⚙ 3.Ordem de Servoço (OS)</a>
+        <a class="nav-link" href="comunicados.html">4. Comunicados & Decisões</a>
+    </div>
+
+    <div class="visão">
+        <img src="img/chave.png" width="63" height="63" alt="Chave">
+
+        <div class="visão-texto">
+            <h4>Visão: Técnico de Manutenção (Tablet Chão de Fábrica)</h4>
+
+            <p>Controles ampliados para toque (touch-friendly), alertas críticos em destaque e acesso direto à Ordem de
+                Serviço.</p>
+        </div>
+
+        <button class="restrito">Dados Restritos da Planta</button>
+    </div>
+    <div class="monitoramento2">
+        <button class="voltar">←Voltar ao Monitoramento</button>
+        <div class="trocar">
+            <label>Trocar Ativo:</label>
+            <select>
+                <option>[R-01]Robô Solda Ponto</option>
+                <option>Robô Solda MIG ABB IRB-2600</option>
+                <option>Prensa Hidráulica Schuler 800T</option>
+                <option>Robô Solda Ponto FANUC R-2000iC</option>
+                <option>Cabine Pintura Eletrostática Dürr</option>
+                <option>Robô Solda MIG Yaskawa Motoman</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="monitor">
+        <div class="cabeçalho">
+            <img src="img/braço.png" width="90" height="90" alt="braço">
+            <div class="identificação">
+                <div class="classificação">
+                    <span class="codigo">R-01</span>
+                    <span class="falha">● FALHA</span>
+                    <span class="solda">Setor: Solda Ponto</span>
+                </div>
+                <h2>Robô Solda Ponto KUKA KR-210</h2>
+                <h4>Célula principal de ponteamento estrutural do chassi — Linha Automotiva A.</h4>
+            </div>
+            <button class="ordem">Abrir Ordem de Serviço para este Ativo</button>
+        </div>
+
+        <div class="info">
+            <div class="indicador">
+                <h5>🌡️TEMPERATURA</h5>
+                <div class="temp">
+                    <h1>94 °C</h1>
+                </div>
+                <p>Limite nominal: 80 °C</p>
+            </div>
+
+            <div class="indicador">
+                <h5>⚡CORRENTE ELÉTRICA</h5>
+                <h1>48.5 A</h1>
+                <p>Trifásico 380V</p>
+            </div>
+
+            <div class="indicador">
+                <h5> 🔄 CICLOS OPERADOS</h5>
+                <h1>142.890</h1>
+                <p>Revisão a cada 150k</p>
+            </div>
+
+            <div class="indicador">
+                <h5>〰️VIBRAÇÃO EIXO</h5>
+                <h1>4.2 mm/s</h1>
+                <p>ISO 10816-3</p>
+            </div>
+        </div>
+
+        <div class="detalhes">
+
+            <div class="especificacoes">
+                <h4>▤ Especificações Técnicas do Equipamento</h4>
+
+                <div class=" cabecalho-linha">
+                    <p>PARÂMETRO TÉCNICO</p>
+                    <p>ESPECIFICAÇÃO</p>
+                </div>
+
+                <div class="linha">
+                    <p>Fabricante / Modelo</p>
+                    <p>KUKA Robotics KR 210 R2700</p>
+                </div>
+
+                <div class="linha">
+                    <p>Carga Útil Máxima</p>
+                    <p>210 kg / Alcance 2.700 mm</p>
+                </div>
+
+                <div class="linha">
+                    <p>Controlador IHM</p>
+                    <p>KR C4 Industrial Ethernet</p>
+                </div>
+
+                <div class="linha">
+                    <p>Pinça de Solda</p>
+                    <p>Servo-pinça MFDC 1000Hz</p>
+                </div>
+
+                <div class="linha">
+                    <p>Protocolo IoT</p>
+                    <p>OPC-UA / MQTT Broker Planta 01</p>
+                </div>
+
+                <div class="linha">
+                    <p>Última Preventiva</p>
+                    <p>12/10/2026</p>
+                </div>
+            </div>
+
+            <div class="historico">
+                <h4>◷ Histórico de Alertas e Telemetria IoT</h4>
+
+                <div class="alerta-falha">
+                    <div class="alerta-topo">
+                        <strong>⊗ FALHA</strong>
+                        <small>Hoje, 19:42</small>
+                    </div>
+                    <p>Alarme E-402: Temperatura do transformador excedeu 90°C.</p>
+                </div>
+
+                <div class="alerta-atencao">
+                    <div class="alerta-topo">
+                        <strong>⚠ ATENÇÃO</strong>
+                        <small>Hoje, 18:15</small>
+                    </div>
+                    <p>Pré-alarme térmico: 82°C detectado durante pico de ciclo.</p>
+                </div>
+
+                <div class="alerta-ok">
+                    <div class="alerta-topo">
+                        <strong>✓ OK</strong>
+                        <small>Ontem, 14:10</small>
+                    </div>
+                    <p>Calibração de eletrodos concluída sem desvios.</p>
+                </div>
+
+            </div>
+        </div>
+</body>
